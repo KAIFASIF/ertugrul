@@ -4,7 +4,7 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Ertugrul - Fashion Store",
+    name: "Ertugrul",
     short_name: "Ertugrul",
     description:
       "Discover beautiful sarees, ladies suits, kurtis and ethnic wear.",
@@ -21,19 +21,19 @@ export default function manifest(): MetadataRoute.Manifest {
 
     icons: [
       {
-        src: "/logo.png",
+        src: "/logo/logo.png",
         sizes: "192x192",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: "/logo.png",
+        src: "/logo/logo.png",
         sizes: "512x512",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: "/logo.png",
+        src: "/logo/logo.png",
         sizes: "512x512",
         type: "image/png",
         purpose: "maskable",
